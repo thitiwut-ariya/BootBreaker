@@ -1,0 +1,34 @@
+# ---- Python ----
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.eggs/
+build/
+dist/
+
+# ---- Virtual environments ----
+.venv/
+venv/
+env/
+ENV/
+
+spec.md
+
+# ---- Calibration output (per-machine; regenerate with `python calibrate.py`) ----
+# These hold YOUR screen coordinates / cart sprite and should not be shared.
+region.json
+cart_template.png
+
+# ---- Generated recordings & previews ----
+debug_recording.mp4
+detection_preview.mp4
+Gameplay.mp4
+Screenshot.png
+
+# ---- OS / editor cruft ----
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
